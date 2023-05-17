@@ -94,4 +94,4 @@ Add this just before our freshly written function. Please make sure the image yo
 Add this image anywhere in your body tag as long as it's above our javascript code.
 
 ## WELL DONE 🎉
-What's next? Well, take a look at what you can do here: [API](/)
+What's next? Well, take a look at what you can do here: [API](https://github.com/lolous-studio/KozyKolors/wiki/API-reference)
