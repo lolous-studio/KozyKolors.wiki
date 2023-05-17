@@ -15,10 +15,11 @@ How to using jsDelivr's CDN; you can also add color-thief if you want dynamic co
         <script src="https://cdn.jsdelivr.net/gh/lolous-studio/KozyKolors@0.1.0/src/kozy-kolors.min.js" type="module"></script>
 
         <!-- ONLY IF YOU WANT TO GENERATE FROM IMAGE !-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+        <script type="module">
+            import { Palette } from "https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js";
 
-        <script>
             // Add your implementation here
+
         </script>
     </body>
 </html>
@@ -26,7 +27,7 @@ How to using jsDelivr's CDN; you can also add color-thief if you want dynamic co
 
 ## Step 2: Create a palette
 ```js
-function updatePalette(color){
+function updatepalette(color){
     let palette = new Palette(color);
 }
 ```
@@ -34,7 +35,7 @@ function updatePalette(color){
 ## Step 3: Add the css variables
 There's many ways to do it like cycling through the generated palette, but let's just add them one by one:
 ```js
-function updatePalette(color){
+function updatepalette(color){
 
     // code from step 2 goes here
 
