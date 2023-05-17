@@ -2,7 +2,7 @@
 ```js
 let palette = new Palette(color, bestPractice, highContrast);
 ```
-*color:* The color to make the palette from in HEX format.
+*color:* Is a string. The color to make the palette from in HEX format.
 
 *bestPractice:* _Optional_, `true` by default, is a boolean that when true, Kozy will find the closest best color to use _(experimental)_.
 
