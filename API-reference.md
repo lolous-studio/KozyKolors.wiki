@@ -3,12 +3,12 @@ creates a palette from a chosen color.
 ```js
 let palette = new Palette(color, bestPractice, highContrast);
 ```
-## usage:
+## Usage
 - **color:** Is a string. The color to make the palette from in HEX format.
 - **bestPractice:** _Optional_, `true` by default, is a boolean that when true, Kozy will find the closest best color to use _(experimental)_.
 - **highContrast:** _Optional_, `false` by default, is a boolean that when true, Kozy will make the color pallette easier to read for disabled people. We recommend you to add a toggle somewhere on your site as Kozy can be really hard to read even for anyone.
 
-## returns:
+## Returns
 ```
 {
   "baseColor": hexColor,
@@ -33,13 +33,13 @@ let palette = new Palette(color, bestPractice, highContrast);
 
 # Hex to Hsl
 Convert hexadecimal (HEX) to hue, saturation lightness (HSL).
-## Usage:
+## Usage
 ```js
 let hsl = hexToHsl(color);
 ```
 - *color:* Is a string. The color to make the palette from in HEX format.
 
-## Returns:
+## Returns
 ```
 [h, s, l]
 ```
