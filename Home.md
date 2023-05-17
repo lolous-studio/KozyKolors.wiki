@@ -2,7 +2,7 @@
 Welcome to the wiki, we'll guide you through adding dynamic color palette from an image using Kozy.
 
 ## Step 1: import Kolors
-Using jsDelivr's CDN:
+How to using jsDelivr's CDN; you can also add color-thief if you want dynamic colors from images.
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -11,7 +11,12 @@ Using jsDelivr's CDN:
     </head>
     <body>
         [...]
-        <script src="https://cdn.jsdelivr.net/gh/lolous-studio/KozyKolors@0.1.0/src/kozy-kolors.min.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/gh/lolous-studio/KozyKolors@0.1.0/src/kozy-kolors.min.js" type="module"></script>
+
+        <!-- ONLY IF YOU WANT TO GENERATE FROM IMAGE !-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+
         <script>
             // Add your implementation here
         </script>
