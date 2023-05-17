@@ -85,7 +85,6 @@ function thief(img){
     console.log(palette);
     let hex = rgbToHex(palette[0][0], palette[0][1], palette[0][2]);
     updatepalette(hex);
-    document.querySelector('input').value = hex;
 }
 ```
 Add this just before our freshly written function. Please make sure the image you use has the proper CORS policies set up before trying to use it. Of course don't forget to add the image in your page:
