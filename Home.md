@@ -12,9 +12,9 @@ How to using jsDelivr's CDN; you can also add color-thief if you want dynamic co
     <body>
         [...]
 
+        <!-- ONLY IF YOU WANT TO GENERATE FROM IMAGE !-->
         <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
 
-        <!-- ONLY IF YOU WANT TO GENERATE FROM IMAGE !-->
         <script type="module">
             import { Palette } from "https://cdn.jsdelivr.net/gh/lolous-studio/KozyKolors@0.1.0/src/kozy-kolors.min.js";
 
